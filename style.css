@@ -1,0 +1,92 @@
+ body {
+      background: #e9ecef;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    /* Kertas buku */
+    .notebook {
+      position: relative;
+      width: 100%;
+      max-width: 520px;          /* responsif */
+      min-height: 280px;
+      max-height: 60vh;          /* teks panjang aman */
+      background:
+        repeating-linear-gradient(
+          to bottom,
+          #ffffff,
+          #ffffff 26px,
+          #d6dee5 27px
+        );
+      border-radius: 6px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+      padding: 30px 25px 30px 70px;
+      overflow: hidden;
+    }
+
+    /* Area teks (scroll jika panjang) */
+    .content {
+      max-height: 100%;
+      overflow-y: auto;
+      padding-right: 10px;
+    }
+
+    /* Scrollbar halus */
+    .content::-webkit-scrollbar {
+      width: 6px;
+    }
+    .content::-webkit-scrollbar-thumb {
+      background: #bbb;
+      border-radius: 10px;
+    }
+
+    /* Margin merah */
+    .notebook::before {
+      content: "";
+      position: absolute;
+      left: 55px;
+      top: 0;
+      width: 2px;
+      height: 100%;
+      background: #e53935;
+    }
+
+    /* Spiral */
+    .spiral {
+      position: absolute;
+      left: 18px;
+      top: 20px;
+    }
+    .spiral span {
+      display: block;
+      width: 14px;
+      height: 14px;
+      border: 2px solid #555;
+      border-radius: 50%;
+      margin-bottom: 12px;
+    }
+
+    /* Text */
+    .typing {
+      font-size: 16px;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      display: inline;
+    }
+
+    /* Cursor 1 baris */
+    .cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1em;
+      background: #000;
+      margin-left: 4px;
+      animation: blink 1s steps(1) infinite;
+      vertical-align: baseline;
+    }
+    .cursor.done {
+      display: none;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
