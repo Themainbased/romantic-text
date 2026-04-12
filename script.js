@@ -1,5 +1,5 @@
  const text =
-`Halo Ayu, gimana kabar kamu?
+`Halo Otie, gimana kabar kamu?
 Baik-baik aja?
 
 Aku pun disini baik kok, aku harap kita bisa berjodoh
